@@ -159,3 +159,14 @@ This project demonstrates the ability to:
        alt="Dashboard_RFM" 
        width="820">
 </p>
+
+
+## 📦 Dataset
+
+Due to file size limitations, the dataset is not included in this repository.
+
+You can download it from:
+Data: https://1drv.ms/f/c/00af3ff0b1e3c79b/IgCbyjhVs6SITJNq2DHTUvGaASuPKPHyIHKb5FsFqHKC-mI?e=KANgko
+Models: https://1drv.ms/f/c/00af3ff0b1e3c79b/IgDO7x90NAMUQp4uZr6RxuIiAQ0TF9SX9APpQwJ_8BleaxM?e=mtQIug
+
+
