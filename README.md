@@ -28,3 +28,31 @@ The analysis integrates **Python (data processing), SQL (data querying), and Pow
 - **Python**: Pandas, NumPy, Matplotlib
 - **SQL**: SQLite
 - **Visualization**: Power BI
+
+
+## 📂 Project Structure
+
+```plaintext
+project/
+│
+├── data/
+│   ├── raw/
+│   └── processed/
+│
+├── notebooks/
+│   ├── 01_data_cleaning.ipynb
+│   ├── 02_eda.ipynb
+│   ├── 03_sql_analysis.ipynb
+│   ├── 04_exports.ipynb
+│
+├── models/
+│   └── transactions.db
+│
+├── outputs/
+│   ├── kpi_monthly.csv
+│   ├── revenue_by_country.csv
+│   ├── top_customers.csv
+│   └── rfm_table.csv
+│
+└── dashboard/
+    └── powerbi_dashboard.pbix
