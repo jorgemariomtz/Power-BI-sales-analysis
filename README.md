@@ -147,7 +147,19 @@ This project demonstrates the ability to:
 
 ## 📸 Dashboard Preview
 
-(Add screenshots here)
+<p align="center">
+  <img src="figures/Executive.png" 
+       alt="Dashboard_analisys" 
+       width="820">
+</p>
+
+
+<p align="center">
+  <img src="figures/RFM.png" 
+       alt="Dashboard_RFM" 
+       width="820">
+</p>
+
 
 ```plaintext
 images/executive.png
