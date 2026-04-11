@@ -146,21 +146,16 @@ This project demonstrates the ability to:
 ---
 
 ## 📸 Dashboard Preview
-
+ ### Executive Revenue Overview
 <p align="center">
   <img src="figures/Executive.png" 
-       alt="Dashboard_analisys" 
+       alt="Dashboard_analysis" 
        width="820">
 </p>
 
-
+### Customer Analysis
 <p align="center">
   <img src="figures/RFM.png" 
        alt="Dashboard_RFM" 
        width="820">
 </p>
-
-
-```plaintext
-images/executive.png
-images/rfm.png
